@@ -8,24 +8,35 @@
 </head>
 <body>
 
-    <!-- NAVIGATION -->
+    <!-- Background -->
+    <canvas id="celestial-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
     <nav>
-        <div class="logo">Ramos Web Portfolio</div>
+        <div class="logo">✦ Ramos Web Portfolio</div>
 
         <ul>
             <li><a class="nav-link" href="#home">Home</a></li>
             <li><a class="nav-link" href="#quiz">Quiz</a></li>
+            <li><a class="nav-link" href="#long-quiz">Long Quiz</a></li>
             <li><a class="nav-link" href="#exam">Exam</a></li>
             <li><a class="nav-link" href="#laboratory">Laboratory</a></li>
             <li><a class="nav-link" href="#certificate">Certificates</a></li>
         </ul>
     </nav>
 
-    <!-- Home page -->
+    <!-- Home -->
     <section id="home" class="home">
 
         <div class="bio">
-            <h1>Hello, I'm <span>Jayn Ramos</span></h1>
+            <p class="eyebrow">✧ Jayn Archive • CS Portfolio</p>
+            <h1>
+                Hello, I'm<br>
+                <span class="name-line">
+                    <span id="typed-first-name">J-ynrodel</span><span class="cursor" aria-hidden="true">|</span>
+                    <span id="constant-last-name">Ramos</span>
+                </span>
+            </h1>
 
             <p>
                 Welcome to my portfolio website. This portfolio showcases
@@ -38,7 +49,7 @@
                 creative works and programming. I enjoy exploring new
                 skills and technologies, and I am always eager to learn new experiences.
                 I am aspiring to be a game developer someday, so I am currently learning
-                c#, unity, 3d modeling, and animation.
+                C#, Unity, 3D modeling, and animation.
             </p>
 
             <div class="socials">
@@ -49,44 +60,47 @@
         </div>
 
         <div class="profile-image">
-            <img src="assets/profile.jpg"  alt="profile">
+            <div class="celestial-halo">
+                <span class="ring ring-inner"></span>
+                <img src="assets/profile.jpg" alt="Jayn Ramos Profile">
+            </div>
         </div>
 
     </section>
 
-    <!-- Quiz page -->
+    <!-- Quiz -->
     <section id="quiz" class="section">
 
-        <h2>Quiz Activities</h2>
+        <h2><span>✦</span> Quiz Activities <span>✦</span></h2>
 
         <div class="gallery">
 
-            <div class="card">
-                <img src="assets/quiz1.png" alt="placeholder">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Quiz 1">
+                <img src="assets/quiz1.png" alt="Quiz 1">
                 <h3>Quiz 1</h3>
                 <p>A quiz to Introduce Cloud Computing</p>
             </div>
 
-            <div class="card">
-                <img src="assets/quiz2.png" alt="placeholder">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Quiz 2">
+                <img src="assets/quiz2.png" alt="Quiz 2">
                 <h3>Quiz 2</h3>
                 <p>A quiz about Virtualization</p>
             </div>
 
-            <div class="card">
-                <img src="assets/quiz3.png" alt="placeholder">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Quiz 3">
+                <img src="assets/quiz3.png" alt="Quiz 3">
                 <h3>Quiz 3</h3>
                 <p>A quiz about Virtual Machine</p>
             </div>
 
-            <div class="card">
-                <img src="assets/Quiz4.png" alt="placeholder">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Quiz 4">
+                <img src="assets/Quiz4.png" alt="Quiz 4">
                 <h3>Quiz 4</h3>
                 <p>A quiz about Introduction to Virtual Networking</p>
             </div>
 
-            <div class="card">
-                <img src="assets/Quiz5.png" alt="placeholder">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Quiz 5">
+                <img src="assets/Quiz5.png" alt="Quiz 5">
                 <h3>Quiz 5</h3>
                 <p>A quiz about Virtual Networking</p>
             </div>
@@ -94,62 +108,62 @@
         </div>
     </section>
 
-    <!-- Long Quiz page -->
-    <section id="Long Quiz" class="section">
+    <!-- Long Quiz -->
+    <section id="long-quiz" class="section">
 
-        <h2>Long Quiz</h2>
+        <h2><span>✦</span> Long Quiz <span>✦</span></h2>
 
         <div class="gallery">
 
-              <div class="card">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Long Quiz 1">
                 <img src="assets/longQuiz1.png" alt="Long Quiz 1">
                 <h3>Long Quiz 1</h3>
-                <p>40/40</p>
+                <p class="score-badge">Score: 40 / 40</p>
             </div>
 
-            <div class="card">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Long Quiz 2">
                 <img src="assets/longQuiz2.png" alt="Long Quiz 2">
                 <h3>Long Quiz 2</h3>
-                <p>38/45</p>
+                <p class="score-badge">Score: 38 / 45</p>
             </div>
 
         </div>
 
     </section>
 
-    <!-- Exam page -->
+    <!-- Exam -->
     <section id="exam" class="section">
 
-        <h2>Examinations</h2>
+        <h2><span>✦</span> Examinations <span>✦</span></h2>
 
         <div class="gallery">
 
-              <div class="card">
-                <img src="assets/prelimExam.jpg" alt="PrelimExam">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Prelim Exam">
+                <img src="assets/prelimExam.jpg" alt="Prelim Exam">
                 <h3>Prelim Exam</h3>
-                <p>64/70</p>
+                <p class="score-badge">Score: 64 / 70</p>
             </div>
 
-            <div class="card">
-                <img src="assets/midtermExam.png" alt="MidtermExam">
+            <div class="card preview-card" tabindex="0" role="button" aria-label="Enlarge Midterm Exam">
+                <img src="assets/midtermExam.png" alt="Midterm Exam">
                 <h3>Midterm Exam</h3>
-                <p>70/70</p>
+                <p class="score-badge">Score: 70 / 70</p>
             </div>
 
         </div>
 
     </section>
 
-    <!-- Laboratory page -->
+    <!-- Laboratory -->
     <section id="laboratory" class="section">
 
-        <h2>Laboratory Activities</h2>
+        <h2><span>✦</span> Laboratory Activities <span>✦</span></h2>
 
         <div class="gallery">
 
             <div class="card">
                 <a href="assets/Laboratory/Ramos-Lab1-Elective3.pdf" target="_blank">
-                <img src="assets/lab1.png" alt="Lab1 proof">
+                    <img src="assets/lab1.png" alt="Lab 1 proof">
                 </a>
                 <h3>Laboratory Activity 1</h3>
                 <p>We made a Virtual Machine with Ubuntu as the OS.</p>
@@ -157,36 +171,35 @@
 
             <div class="card">
                 <a href="assets/Laboratory/Ramos-Elective3-Lab2.pdf" target="_blank">
-                <img src="assets/lab2.png" alt="Lab2 proof">
+                    <img src="assets/lab2.png" alt="Lab 2 proof">
                 </a>
                 <h3>Laboratory Activity 2</h3>
-                <p>We made a Ubuntu server in VM and successfully connected the ubuntu vm to server.</p>
+                <p>We made an Ubuntu server in VM and successfully connected the Ubuntu VM to the server.</p>
             </div>
+
             <div class="card">
-                <img src="https://placehold.co/600x400" alt="placeholder">
+                <a href="assets/Laboratory/RAMOS_NETLAB1_MIDTERM.pdf" target="_blank">
+                    <img src="assets/lab3.png" alt="Lab 3 proof">
+                </a>
                 <h3>Laboratory Activity 3</h3>
-                <p>placeholder</p>
+                <p>Network configuration and midterm laboratory implementation.</p>
             </div>
 
         </div>
 
     </section>
 
-    <!-- Certificate page-->
+    <!-- Certificate -->
     <section id="certificate" class="section">
 
-        <h2>Certificates</h2>
+        <h2><span>✦</span> Certificates <span>✦</span></h2>
 
         <div class="certificate-container">
-
-            <button onclick="previousCertificate()">◀</button>
-
-            <img id="certificateImage"
-                 src="assets/FailForward.png"
-                 alt="Certificate">
-
-            <button onclick="nextCertificate()">▶</button>
-
+            <div class="certificate-frame">
+                <img id="certificateImage"
+                     src="assets/FailForward.png"
+                     alt="Certificate">
+            </div>
         </div>
 
         <p id="certificateTitle">AWSPEAK Victory: Fail Forward Fluently</p>
@@ -194,87 +207,213 @@
 
     </section>
 
-    <!-- FOOTER -->
+    <div id="card-modal" class="card-modal" role="dialog" aria-modal="true" aria-label="Card preview" hidden>
+        <button class="modal-close" type="button" aria-label="Close preview">&times;</button>
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Tatak Jayn Certified</p>
+        <p>✦ © 2026 Tatak Jayn Certified ✦</p>
     </footer>
 
 <script>
+   
+    const firstNames = ["J-ynrodel", "Jayn"]; 
+    const constantLastName = "Ramos";     
 
+    const typedFirstNameEl = document.getElementById("typed-first-name");
+    const constantLastNameEl = document.getElementById("constant-last-name");
+    constantLastNameEl.textContent = constantLastName;
+
+    let nameIndex = 0;
+    let charIndex = firstNames[0].length;
+    let isDeleting = true;
+
+    function runNameTyping() {
+        const currentWord = firstNames[nameIndex];
+
+        if (isDeleting) {
+            charIndex--;
+            typedFirstNameEl.textContent = currentWord.substring(0, charIndex);
+        } else {
+            charIndex++;
+            typedFirstNameEl.textContent = currentWord.substring(0, charIndex);
+        }
+
+        let delay = isDeleting ? 85 : 130;
+
+        if (!isDeleting && charIndex === currentWord.length) {
+            delay = 2200;
+            isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            nameIndex = (nameIndex + 1) % firstNames.length;
+            delay = 400;
+        }
+
+        setTimeout(runNameTyping, delay);
+    }
+
+    setTimeout(runNameTyping, 2000);
+
+    // Card preview
+    const cardModal = document.getElementById("card-modal");
+    const modalImage = document.getElementById("modal-image");
+    const modalTitle = document.getElementById("modal-title");
+    const modalDescription = document.getElementById("modal-description");
+    const modalClose = cardModal.querySelector(".modal-close");
+    let lastFocusedCard = null;
+
+    function openCardPreview(card) {
+        const image = card.querySelector("img");
+        lastFocusedCard = card;
+        modalImage.src = image.src;
+        modalImage.alt = image.alt;
+        modalTitle.textContent = card.querySelector("h3").textContent;
+        modalDescription.textContent = card.querySelector("p").textContent;
+        cardModal.hidden = false;
+        document.body.classList.add("modal-open");
+        modalClose.focus();
+    }
+
+    function closeCardPreview() {
+        cardModal.hidden = true;
+        document.body.classList.remove("modal-open");
+        modalImage.src = "";
+        if (lastFocusedCard) lastFocusedCard.focus();
+    }
+
+    document.querySelectorAll("#quiz .preview-card, #long-quiz .preview-card, #exam .preview-card").forEach(card => {
+        card.addEventListener("click", () => openCardPreview(card));
+        card.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openCardPreview(card);
+            }
+        });
+    });
+
+    modalClose.addEventListener("click", closeCardPreview);
+    cardModal.addEventListener("click", event => {
+        if (event.target === cardModal) closeCardPreview();
+    });
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && !cardModal.hidden) closeCardPreview();
+    });
+
+    // Active nav
     const sections = document.querySelectorAll("section");
     const navLinks = document.querySelectorAll(".nav-link");
 
     window.addEventListener("scroll", () => {
+        let current = "";
 
-    let current = "";
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 160;
+            if (scrollY >= sectionTop) {
+                current = section.getAttribute("id");
+            }
+        });
 
-    sections.forEach(section => {
-
-        const sectionTop = section.offsetTop - 150;
-        const sectionHeight = section.clientHeight;
-
-        if (scrollY >= sectionTop) {
-            current = section.getAttribute("id");
-        }
+        navLinks.forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === "#" + current) {
+                link.classList.add("active");
+            }
+        });
     });
 
-    navLinks.forEach(link => {
+    // Background
+    const canvas = document.getElementById("celestial-canvas");
+    const ctx = canvas.getContext("2d");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        link.classList.remove("active");
+    let width, height, particles = [];
 
-        if(link.getAttribute("href") === "#" + current){
-            link.classList.add("active");
+    function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+    }
+
+    function createParticles() {
+        particles = [];
+        const count = Math.min(Math.floor((width * height) / 18000), 85);
+
+        for (let i = 0; i < count; i++) {
+            const isRose = Math.random() < 0.28;
+            particles.push({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                radius: Math.random() * 1.6 + 0.5,
+                alpha: Math.random() * 0.5 + 0.15,
+                alphaSpeed: (Math.random() * 0.006 + 0.002) * (Math.random() < 0.5 ? 1 : -1),
+                vy: -(Math.random() * 0.12 + 0.03),
+                vx: (Math.random() - 0.5) * 0.08,
+                color: isRose ? "212, 106, 132" : "232, 230, 245",
+                isStar: Math.random() < 0.2
+            });
+        }
+    }
+
+    function drawFourPointStar(x, y, r, alpha, color) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.fillStyle = `rgba(${color}, ${alpha})`;
+        ctx.beginPath();
+        ctx.moveTo(0, -r * 2.4);
+        ctx.quadraticCurveTo(0, 0, r * 2.4, 0);
+        ctx.quadraticCurveTo(0, 0, 0, r * 2.4);
+        ctx.quadraticCurveTo(0, 0, -r * 2.4, 0);
+        ctx.quadraticCurveTo(0, 0, 0, -r * 2.4);
+        ctx.fill();
+        ctx.restore();
+    }
+
+    function animateCelestial() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (const p of particles) {
+            if (!prefersReducedMotion) {
+                p.y += p.vy;
+                p.x += p.vx;
+                p.alpha += p.alphaSpeed;
+
+                if (p.alpha <= 0.1 || p.alpha >= 0.65) {
+                    p.alphaSpeed *= -1;
+                }
+                if (p.y < -10) p.y = height + 10;
+                if (p.x < -10) p.x = width + 10;
+                if (p.x > width + 10) p.x = -10;
+            }
+
+            if (p.isStar) {
+                drawFourPointStar(p.x, p.y, p.radius, p.alpha, p.color);
+            } else {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(${p.color}, ${p.alpha})`;
+                ctx.fill();
+            }
         }
 
+        if (!prefersReducedMotion) {
+            requestAnimationFrame(animateCelestial);
+        }
+    }
+
+    window.addEventListener("resize", () => {
+        resizeCanvas();
+        createParticles();
     });
 
-});
-
-    const certificates = [
-        {
-            image: "assets/FailForward.png",
-            title: "AWSPEAK Victory: Fail Forward Fluently",
-            description: "This certificate is awarded for completing the AWSPEAK Victory program, demonstrating proficiency in overcoming challenges and embracing failure as a stepping stone to success."
-        },
-        {
-            image: "https://placehold.co/600x400/png",
-            title: "Certificate 2 placeholder"
-        },
-        {
-            image: "https://placehold.co/600x400/png",
-            title: "Certificate 3 placeholder"
-        }
-    ];
-
-    let current = 0;
-
-    function updateCertificate() {
-
-        document.getElementById("certificateImage").src =
-            certificates[current].image;
-
-        document.getElementById("certificateTitle").textContent =
-            certificates[current].title;
-
-            document.getElementById("certificateDescription").textContent =
-            certificates[current].description;
-    }
-
-    function nextCertificate() {
-        current = (current + 1) % certificates.length;
-        updateCertificate();
-    }
-
-    function previousCertificate() {
-        current =
-            (current - 1 + certificates.length) %
-            certificates.length;
-
-        updateCertificate();
-}
-
-
-
+    resizeCanvas();
+    createParticles();
+    animateCelestial();
 </script>
 
 </body>
